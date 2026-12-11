@@ -22,7 +22,11 @@ class Reg{
     State:Locator;
     City:Locator;
     Submit:Locator;
+<<<<<<< HEAD
     assertion:Locator;
+=======
+    assertion :Locator;
+>>>>>>> 50a90c2a6ebd4f3b893bc226bd0b85844ccaff07
 
     constructor(page:Page){
         this.page= page;
@@ -44,6 +48,7 @@ class Reg{
         this.City= page.locator("#city");
         this.Submit = page.locator("#submit");
         this.assertion = page.locator(".app_logo");
+       
 
     }     
 
